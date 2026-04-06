@@ -1,0 +1,54 @@
+h1{
+    color: cornflowerblue;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#description{
+    background-color: coral;
+}
+
+h2{
+   color: fuchsia;
+   background-color: burlywood;
+}
+footer{
+    background-color: rgb(115, 7, 255);
+}
+a{
+    color: rgb(0, 132, 255);
+    font-family: sans-serif;
+    font-size: 20px;
+}
+#bengali-food{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: cornflowerblue;
+}
+
+#gujarati-food {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: cornflowerblue;
+}
+
+#mughalai-food{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: cornflowerblue;
+}
+
+#punjabi-food{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: cornflowerblue;
+}
+
+#punjabi-food {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: cornflowerblue;
+}
+
+#south-indian-cuisine {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: cornflowerblue;
+}
+
+
+
+
